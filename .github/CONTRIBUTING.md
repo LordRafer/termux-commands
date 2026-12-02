@@ -2,7 +2,7 @@
 
 Thank you for your interest in contributing.
 
-This project aims to build the **most comprehensive Termux command documentation on GitHub**. Contributions from beginners and experienced users are both welcome.
+This project aims to build a **comprehensive Termux command reference**. Contributions from beginners and experienced users are both welcome.
 
 ---
 
@@ -92,7 +92,7 @@ commands/C.md
 
 Add command documentation using this format:
 
-```
+````text
 ## command_name
 
 Description
@@ -114,7 +114,7 @@ example command
 Use Case
 
 Explain real world use.
-```
+````
 
 6 Commit changes.
 

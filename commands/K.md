@@ -1,164 +1,123 @@
-# J Commands (Termux Edition)
+# K Commands (Termux Edition)
 
-Commands starting with the letter **J**.
+Commands starting with the letter **K**.
 
 ---
 
-## `jobs`
+## `kill`
 
 **Description:**  
-Displays the list of **active jobs** (background or suspended processes) in the current shell session.
+Sends a signal to a process by its **PID**. It is a shell builtin, so it works without installing anything.
 
 **Use Case:**  
-Checking which programs are running in the background or paused.
+Stopping a hung process, restarting a service, or sending `SIGHUP`/`SIGTERM` to a daemon.
 
 ### Example
 
 ```bash
-jobs
+kill 1234
 ```
 
-**Output**
-
-```
-[1]+  Running    python server.py &
-[2]-  Stopped    nano notes.txt
-```
-
-Example: resume job in foreground
+Send a specific signal:
 
 ```bash
-fg %1
+kill -TERM 1234
+kill -9 1234
 ```
+
+List available signals:
+
+```bash
+kill -l
+```
+
+**Output (Snippet)**
+
+```
+HUP INT QUIT ILL TRAP ABRT BUS FPE KILL USR1 SEGV USR2 PIPE ALRM TERM
+```
+
+> In Termux, prefer `SIGTERM` first and `SIGKILL` (`-9`) only as a last resort.
 
 ---
 
-## `join`
+## `killall`
 
 **Description:**  
-Combines lines of two files based on a **common field** (similar to a database join).
+Kills processes by **exact name** instead of by PID. Provided by the `psmisc` package.
 
 **Use Case:**  
-Merging data from two files that share a common column.
-
-### Example
-
-File1:
-
-```
-1 Alice
-2 Bob
-```
-
-File2:
-
-```
-1 Engineer
-2 Designer
-```
-
-Command:
-
-```bash
-join file1.txt file2.txt
-```
-
-**Output**
-
-```
-1 Alice Engineer
-2 Bob Designer
-```
-
----
-
-## `jq`
-
-**Description:**  
-A powerful **command-line JSON processor** used to parse, filter, and manipulate JSON data.
-
-**Use Case:**  
-Processing API responses, formatting JSON files, and extracting specific fields.
+Stopping every instance of a program, such as all `python` or `ssh` processes.
 
 > Install if not available:
 
 ```bash
-pkg install jq
+pkg install psmisc
 ```
 
 ### Example
 
 ```bash
-echo '{"name":"Termux","type":"terminal"}' | jq '.name'
+killall python
+```
+
+Force-kill all matching processes:
+
+```bash
+killall -9 python
 ```
 
 **Output**
 
 ```
-"Termux"
+(A matching process is terminated; no output is printed on success.)
 ```
 
-Example extracting multiple fields:
-
-```bash
-jq '.name, .type' data.json
-```
+> `killall` matches the exact process name. `killall py` will not match `python`.
+> Be careful: it can kill the process you are currently using.
 
 ---
 
-## `jps`
+## `keytool`
 
 **Description:**  
-Lists running **Java processes** along with their process IDs.
+Java's **key and certificate management tool**. It creates keystores, generates key pairs, signs certificate requests, and lists certificates.
 
 **Use Case:**  
-Checking which Java applications are currently running.
+Generating a keystore for an Android/APK signing key, a TLS key pair, or inspecting a `.jks`/`.p12` keystore.
 
-> Requires Java installed.
+> Requires a JDK. Install if not available:
+
+```bash
+pkg install openjdk-17
+```
 
 ### Example
 
-```bash
-jps
-```
-
-**Output**
-
-```
-1234 Main
-5678 Jps
-```
-
----
-
-## `jar`
-
-**Description:**  
-A tool used to **create, extract, and manage Java Archive (.jar) files**.
-
-**Use Case:**  
-Packaging Java programs or extracting files from `.jar` archives.
-
-### Example
-
-Create jar:
+Generate a key pair in a new JKS keystore:
 
 ```bash
-jar cf app.jar *.class
+keytool -genkeypair -alias mykey -keyalg RSA -keysize 2048 \
+  -validity 365 -keystore keystore.jks
 ```
 
-Extract jar:
+List the contents of a keystore:
 
 ```bash
-jar xf app.jar
+keytool -list -v -keystore keystore.jks
 ```
 
-**Output**
+**Output (Snippet)**
 
 ```
-Files extracted from app.jar
+Keystore type: JKS
+Keystore provider: SUN
+
+Your keystore contains 1 entry
+
+Alias name: mykey
+Creation date: ...
 ```
 
----
-
-✔ This document is part of a **Termux Commands Reference Guide organized alphabetically**.
+> `keytool` is part of the JDK, not a standalone Termux package. It is not
+> installed by default.

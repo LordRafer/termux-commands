@@ -65,6 +65,23 @@ A quick reference guide for the most commonly used Termux and Linux commands, so
 | **zip** | compress files into an archive |
 
 ---
+
+**Termux:API quick reference** — all 57 commands are documented in [TERMUX_API.md](TERMUX_API.md).
+
+| Command | Description |
+| :--- | :--- |
+| **termux-battery-status** | battery status as JSON |
+| **termux-clipboard-get/set** | read/write the clipboard |
+| **termux-notification** | post a system notification |
+| **termux-toast** | transient popup message |
+| **termux-location** | GPS/network location |
+| **termux-camera-photo** | take a photo |
+| **termux-sms-list/send** | read/send SMS |
+| **termux-vibrate** | vibrate the device |
+| **termux-torch** | flashlight on/off |
+| **termux-wifi-connectioninfo** | current Wi-Fi details |
+
+---
 **Termux Special Commands**
 
 | Command | Description |

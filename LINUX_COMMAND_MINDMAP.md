@@ -1,6 +1,6 @@
 # Linux & Termux Command Mindmap
 
-```json
+```text
 Termux & Linux Commands
 │
 ├── File & Directory Management

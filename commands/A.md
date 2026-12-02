@@ -119,7 +119,7 @@ The following NEW packages will be installed:
 **Description:**  
 Prints the device's **hardware architecture**.
 
-In Termux, this usually returns an **ARM-based architecture**, which is important when downloading compiled binaries.
+In Termux, the default `coreutils` build does **not** expose `arch`. Use `uname -m` instead, which prints the same architecture.
 
 **Use Case:**  
 Checking whether your Android device is **32-bit or 64-bit** before downloading tools or binaries.
@@ -127,7 +127,8 @@ Checking whether your Android device is **32-bit or 64-bit** before downloading 
 ### Example
 
 ```bash
-arch
+arch          # not linked by default in Termux
+uname -m      # prints the same architecture
 ```
 
 **Output**
@@ -137,6 +138,9 @@ aarch64
 ```
 
 > `aarch64` means **64-bit ARM**, which is standard for most modern Android phones.
+>
+> **Termux:** `arch` is not linked by default, even though `coreutils` is
+> installed. Run `uname -m` instead.
 
 ---
 

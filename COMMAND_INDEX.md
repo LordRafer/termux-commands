@@ -1,123 +1,117 @@
 # Command Index
 
-This file lists all commands documented in the repository.
+All commands documented in `commands/`, grouped by first letter.
+
+**150 unique commands** across 26 letter files.
+
+> Termux:API commands are documented separately in [TERMUX_API.md](TERMUX_API.md) — all 57 are covered there.
+
+---
 
 ## A
 
-apt  
-awk  
-alias  
-arch  
+`alias` · `am` · `apropos` · `apt` · `arch` · `awk`
 
 ## B
 
-bash  
-bg  
-bind  
-builtin  
+`base64` · `bash` · `bc` · `bg` · `bind` · `bzip2`
 
 ## C
 
-cat  
-cd  
-chmod  
-chown  
-clear  
-cp  
-curl  
+`cat` · `cd` · `chmod` · `chown` · `clear` · `cp` · `curl`
 
 ## D
 
-date  
-dd  
-df  
-diff  
-du  
+`date` · `df` · `diff` · `dir` · `dos2unix` · `dpkg` · `du`
 
 ## E
 
-echo  
-env  
-exit  
+`echo` · `env` · `exit` · `expand` · `export` · `expr`
 
 ## F
 
-find  
-free  
+`false` · `fg` · `file` · `find` · `fold` · `free` · `ftp`
 
 ## G
 
-git  
-grep  
+`getconf` · `git` · `gpg` · `grep` · `groups` · `gunzip` · `gzip`
 
 ## H
 
-head  
-history  
-htop  
+`head` · `hexdump` · `history` · `host` · `hostname` · `htop`
 
 ## I
 
-ip  
-ifconfig  
+`id` · `ifconfig` · `info` · `install` · `ionice` · `ip`
+
+## J
+
+`jar` · `jobs` · `join` · `jps` · `jq`
 
 ## K
 
-kill  
+`keytool` · `kill` · `killall`
 
 ## L
 
-less  
-ln  
-ls  
+`less` · `ln` · `locate` · `login` · `logout` · `ls` · `lsof`
 
 ## M
 
-make  
-mkdir  
-mv  
+`make` · `man` · `md5sum` · `mkdir` · `more` · `mount` · `mv`
 
 ## N
 
-nano  
-netstat  
-nmap  
+`nano` · `netstat` · `nice` · `nl` · `nohup` · `nproc`
+
+## O
+
+`objdump` · `od` · `open` · `openssl` · `openssl rand`
 
 ## P
 
-ping  
-pkg  
-ps  
-pwd  
+`passwd` · `pgrep` · `ping` · `pkill` · `ps` · `pwd` · `python`
+
+## Q
+
+`quota` · `quotacheck` · `quotaoff` · `quotaon`
 
 ## R
 
-rm  
-rmdir  
+`read` · `reboot` · `rename` · `rev` · `rm` · `rmdir` · `rsync`
 
 ## S
 
-sed  
-ssh  
-scp  
+`scp` · `screen` · `sed` · `sleep` · `sort` · `ssh` · `stat`
 
 ## T
 
-tar  
-top  
-touch  
+`tar` · `tee` · `time` · `top` · `touch` · `tr` · `tree`
 
 ## U
 
-uname  
-uptime  
+`uname` · `uniq` · `unzip` · `uptime` · `useradd` · `userdel`
+
+## V
+
+`vdir` · `vi` · `vim` · `vmstat`
 
 ## W
 
-wget  
-whoami  
+`watch` · `wc` · `wget` · `whereis` · `which` · `who` · `whoami`
+
+## X
+
+`xargs` · `xclip` · `xxd`
+
+## Y
+
+`yarn` · `yes`
 
 ## Z
 
-zip  
-unzip
+`zcat` · `zgrep` · `zip` · `zless` · `zmore`
+
+---
+
+_Generated from the actual `##` headings: 150 commands. Regenerate with `python3 scripts/validate.py --index`._

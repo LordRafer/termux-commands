@@ -2,7 +2,7 @@
 
 # 📱⚡ Termux Command Encyclopedia
 
-### *The most complete Termux + Linux command reference for Android — A to Z, zero to hero.*
+### *A Termux + Linux command reference for Android — A to Z, zero to hero.*
 
 ![CI](https://github.com/trmxvibs/termux-commands/actions/workflows/ci.yml/badge.svg?branch=main)
 ![GitHub stars](https://img.shields.io/github/stars/trmxvibs/termux-commands?style=for-the-badge&color=yellow&logo=github)
@@ -20,6 +20,8 @@
 ![YouTube](https://img.shields.io/badge/YouTube-%40Termux2-red?style=for-the-badge&logo=youtube&logoColor=white)
 
 </div>
+
+> ✅ **Verified 2026-12-02** against Termux:API app **v0.53.0** and the `termux-api` package **0.60.1**. `TERMUX_API.md` covers all **57** commands.
 
 ---
 
@@ -50,6 +52,7 @@ termux-commands/
 │   ├── A.md  B.md  C.md  D.md  E.md  F.md  G.md  H.md  I.md  J.md
 │   ├── K.md  L.md  M.md  N.md  O.md  P.md  Q.md  R.md  S.md  T.md
 │   └── U.md  V.md  W.md  X.md  Y.md  Z.md
+├── 📁 scripts/                    # Validation script (links, duplicates, package names)
 ├── 📄 README.md                   # 👋 You are here
 ├── 📄 CHEATSHEET.md                # ⚡ Quick command reference (A–Z, condensed)
 ├── 📄 COMMAND_INDEX.md             # 📑 Master index of every documented command
@@ -95,7 +98,7 @@ pkg install python
 | [Command Master List](COMMAND_MASTER_LIST.md) | 📚 | Extended master reference of all commands |
 | [Cheat Sheet](CHEATSHEET.md) | ⚡ | Quick, condensed command reference |
 | [Learning Path](LEARNING_PATH.md) | 🧭 | Beginner → Advanced roadmap (staged) |
-| [🎓 Zero to Hero Course](TERMUX_ZERO_TO_HERO.md) | 🎓 | **Full course** — installation → scripting → servers → customization → security (22 modules) |
+| [🎓 Zero to Hero Course](TERMUX_ZERO_TO_HERO.md) | 🎓 | **Full course** — installation → scripting → servers → customization → security (37 modules) |
 | [Networking Commands](NETWORKING.md) | 🌐 | Network diagnostics & connectivity tools |
 | [Termux API](TERMUX_API.md) | 📲 | Android hardware integration commands |
 | [Hacking / Security Tools](HACKING_TOOLS.md) | 🛡️ | Pentest & security tool references *(authorized use only ⚠️)* |
@@ -167,9 +170,11 @@ pkg install python
 | `termux-vibrate` | 📳 | Vibrate device |
 | `termux-volume` | 🔊 | Control volume |
 
+> `TERMUX_API.md` documents **all 57** commands shipped by `termux-api-package`, including Android permissions, version caveats, and a troubleshooting table.
+
 ## 🛡️ Security & Pentest Tools
 
-`HACKING_TOOLS.md` references common **network & security testing** tools (`nmap`, `sqlmap`, `tshark`, etc.).
+`HACKING_TOOLS.md` lists common **network & security testing** tools, which ones are actually packaged for Termux (only `nmap`), and how to run the rest in a lab.
 
 > ⚠️ **Disclaimer:** These references are for **authorized security research, learning labs, and your own systems only**. Using these tools against systems you don't own or don't have explicit permission to test is **illegal**. This repository does not endorse or support unauthorized access.
 
@@ -179,7 +184,7 @@ pkg install python
 
 | Resource | Best for |
 |---|---|
-| 🧭 [Learning Path](LEARNING_PATH.md) | A quick staged roadmap — 11 stages, beginner to advanced |
+| 🧭 [Learning Path](LEARNING_PATH.md) | A quick staged roadmap — 12 stages, beginner to advanced |
 | 🎓 [Zero to Hero Course](TERMUX_ZERO_TO_HERO.md) | A **complete course**: installation, setup, file ops, permissions, packages, scripting & cron automation, Termux-API, Git, programming language setup, local servers, zsh/theming, GUI desktop (VNC), and an ethical security-tools overview |
 | 🧠 [Command Mindmap](LINUX_COMMAND_MINDMAP.md) | Visual/conceptual grouping of commands |
 | ⚡ [Cheat Sheet](CHEATSHEET.md) | Fast lookup while you work |
@@ -188,9 +193,12 @@ pkg install python
 
 ## 📦 Installation
 
-Install Termux from **F-Droid** (⚠️ not Play Store — it's outdated there):
+Install Termux from **F-Droid** or **GitHub Releases**:
 
-🔗 https://f-droid.org/packages/com.termux/
+- F-Droid: https://f-droid.org/packages/com.termux/
+- GitHub: https://github.com/termux/termux-app/releases
+
+> ⚠️ **Do not mix sources.** Termux and all its plugins (Termux:API, Termux:Styling, Termux:Boot, …) must come from the same source and signing key. Mixing them fails with `INSTALL_FAILED_UPDATE_INCOMPATIBLE` / "App not installed". The Google Play build is an experimental branch for Android 11+ with missing functionality; F-Droid or GitHub is recommended.
 
 Then set it up:
 
@@ -225,6 +233,8 @@ Contributions are welcome! 🎉 Found a missing command, a typo, or want to add 
 4. 📬 Open a Pull Request
 
 See full guidelines: [`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Issue Template](ISSUE_TEMPLATE.md)
+
+Before opening a PR, run `python3 scripts/validate.py` (pass `--packages /path/to/Packages.gz` to also validate package names).
 
 ---
 

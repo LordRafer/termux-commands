@@ -70,9 +70,10 @@ A command-line utility used to **access the system clipboard** from the terminal
 **Use Case:**  
 Copying command output to the clipboard or pasting clipboard content into files.
 
-> Install if not available:
+> `xclip` lives in the X11 repository. Enable it first, then install:
 
 ```bash
+pkg install x11-repo
 pkg install xclip
 ```
 

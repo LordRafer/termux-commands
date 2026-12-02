@@ -290,6 +290,8 @@ git clone https://github.com/your-username/project.git
 termux-battery-status
 ```
 
+> Also install the **Termux:API app** from the same source as Termux (F-Droid or GitHub). Mixing sources breaks the signature check; see [TERMUX_API.md](TERMUX_API.md).
+
 ---
 
 # Stage 11 — Advanced & Security Tools

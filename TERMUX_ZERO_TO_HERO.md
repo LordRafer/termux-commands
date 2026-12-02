@@ -65,7 +65,7 @@ Termux ek **Android terminal emulator + Linux environment** hai jo bina root ke 
 
 ## Module 1 — Installation
 
-⚠️ **Google Play Store wala Termux purana ho chuka hai aur ab update nahi hota.** Hamesha ye do sources use karo:
+⚠️ **Google Play Store wala Termux ek experimental branch hai (Android 11+), jisme kuch functionality missing hai. Zyada tar users ke liye F-Droid ya GitHub Releases better hai.** Hamesha ye do sources use karo:
 
 ### Option A: F-Droid (Recommended)
 
@@ -566,7 +566,7 @@ Detailed step-by-step exploitation guides is course ka part nahi hain — ye sir
 | Package install fail ho raha | `pkg update && pkg upgrade -y` phir try karo |
 | `Unable to locate package` | Repo mirror change karo: `termux-change-repo` |
 | Termux crash ho raha | RAM kam ho sakti hai — heavy tasks (compiling) ke liye `termux-wake-lock` use karo |
-| Python pip install fail | `pkg install clang python-dev` pehle install karo |
+| Python pip install fail | `pkg install clang python` pehle install karo |
 
 ---
 
@@ -1218,7 +1218,7 @@ Apply karne ke liye: `termux-reload-settings`
 ## A4. Frequently Asked Questions (FAQ)
 
 **Q: Termux Play Store se install karu ya F-Droid se?**
-A: Hamesha **F-Droid** ya GitHub Releases se. Play Store version 2021 se update band ho chuka hai aur bahut sare packages usme kaam nahi karte.
+A: Zyada tar users ke liye **F-Droid** ya GitHub Releases behtar hai. Play Store ka Termux ek **experimental branch** hai (Android 11+), jisme kuch functionality missing hai. Sab Termux apps/plugins **ek hi source** se install karo — alag sources mix karne par signature mismatch (`INSTALL_FAILED_UPDATE_INCOMPATIBLE`) aata hai.
 
 **Q: Termux ke liye root chahiye kya?**
 A: Nahi. Termux bina root ke poora chalta hai. Root sirf kuch advanced/system-level tasks ke liye chahiye hota hai (optional).

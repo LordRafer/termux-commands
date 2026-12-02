@@ -72,3 +72,23 @@ jobs:
 
       - name: 🎉 Success
         run: echo "All checks passed! Repository structure looks good ✅"
+
+  validate-content:
+    name: Validate Content
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 📥 Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 🐍 Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 📦 Download Termux package index
+        run: |
+          curl -fsSL https://packages.termux.dev/apt/termux-main/dists/stable/main/binary-aarch64/Packages.gz -o /tmp/Packages.gz
+
+      - name: ✅ Validate repository
+        run: python3 scripts/validate.py --packages /tmp/Packages.gz

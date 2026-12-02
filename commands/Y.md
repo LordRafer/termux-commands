@@ -50,15 +50,9 @@ Termux
 
 ---
 
-## `yes | command`
+### Piping `yes` into a command
 
-**Description:**  
-Used to **automatically confirm prompts** for commands that ask for user confirmation.
-
-**Use Case:**  
-Automating installations or commands that repeatedly ask for confirmation.
-
-### Example
+Use `yes` to automatically answer `y` to prompts:
 
 ```bash
 yes | pkg upgrade
@@ -71,7 +65,8 @@ Do you want to continue? [Y/n]
 y
 ```
 
-The `yes` command automatically sends `y` as input.
+The `yes` command sends `y` on each line. Prefer a command's own `-y`/`--yes`
+flag where one exists (e.g. `pkg upgrade -y`) — it is safer than blind piping.
 
 ---
 
