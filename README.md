@@ -198,7 +198,7 @@ Install Termux from **F-Droid** or **GitHub Releases**:
 - F-Droid: https://f-droid.org/packages/com.termux/
 - GitHub: https://github.com/termux/termux-app/releases
 
-> ⚠️ **Do not mix sources.** Termux and all its plugins (Termux:API, Termux:Styling, Termux:Boot, …) must come from the same source and signing key. Mixing them fails with `INSTALL_FAILED_UPDATE_INCOMPATIBLE` / "App not installed". The Google Play build is an experimental branch for Android 11+ with missing functionality; F-Droid or GitHub is recommended.
+> ⚠️ **Do not mix sources.** Termux and all its plugins (Termux:API, Termux:Styling, Termux:Boot, …) must come from the same source and signing key. Mixing them fails with `INSTALL_FAILED_UPDATE_INCOMPATIBLE` / "App not installed". The Google Play build is an experimental branch for Android 11+ with missing functionality (some Termux:API commands are unavailable); F-Droid or GitHub is recommended.
 
 Then set it up:
 

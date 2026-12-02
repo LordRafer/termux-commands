@@ -33,6 +33,11 @@ pkg install termux-api
 >
 > The Google Play build is an **experimental branch** for Android 11+ with
 > missing functionality and bugs; F-Droid or GitHub is recommended for most users.
+>
+> On the Google Play build, **some Termux:API commands are unavailable**. For
+> example, `termux-sensor` reports `Termux:API is not yet available on Google Play`
+> (see [termux-play-store/termux-apps#29](https://github.com/termux-play-store/termux-apps/issues/29)).
+> Use F-Droid or GitHub for full API coverage.
 
 Quick check:
 
@@ -115,6 +120,9 @@ termux-sensor -c                          # release sensor resources
 
 Options: `-a` all sensors (battery impact), `-s` sensor names (partial match),
 `-d` delay in ms, `-n` number of samples, `-c` cleanup.
+
+> On the Google Play build this command reports
+> `Termux:API is not yet available on Google Play`; use F-Droid or GitHub.
 
 ### `termux-telephony-deviceinfo`
 
@@ -737,6 +745,7 @@ termux-api-stop
 |---|---|
 | Command hangs or prints nothing | Termux:API app not installed, disabled, or signed with a different key; check the same-source rule in §1 |
 | `termux-api-start` says "Not found; no service started" | App missing or not from the same source; reinstall Termux + API app from one source |
+| `termux-sensor` says "Termux:API is not yet available on Google Play" | Google Play build limitation; use F-Droid or GitHub |
 | `termux-camera-photo` writes an empty file | Device/OEM camera HAL issue; try a different camera id (`termux-camera-info`) — [#514](https://github.com/termux/termux-api/issues/514) |
 | `termux-location -r updates` exits after ~30 s | Known updates-mode crash — [#898](https://github.com/termux/termux-api/issues/898) |
 | `termux-battery-status` occasionally hangs | Known intermittent hang — [#861](https://github.com/termux/termux-api/issues/861) |
