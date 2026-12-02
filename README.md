@@ -54,6 +54,7 @@ termux-commands/
 │   └── U.md  V.md  W.md  X.md  Y.md  Z.md
 ├── 📁 scripts/                    # Validation script (links, duplicates, package names)
 ├── 📄 README.md                   # 👋 You are here
+├── 📄 CHANGELOG.md                # 📝 What changed and what was verified
 ├── 📄 CHEATSHEET.md                # ⚡ Quick command reference (A–Z, condensed)
 ├── 📄 COMMAND_INDEX.md             # 📑 Master index of every documented command
 ├── 📄 COMMAND_MASTER_LIST.md       # 📚 Extended master list of commands
@@ -95,6 +96,7 @@ pkg install python
 | Section | Emoji | Description |
 |---|---|---|
 | [Command Index](COMMAND_INDEX.md) | 📑 | Complete alphabetical command list |
+| [Changelog](CHANGELOG.md) | 📝 | What changed and what was verified |
 | [Command Master List](COMMAND_MASTER_LIST.md) | 📚 | Extended master reference of all commands |
 | [Cheat Sheet](CHEATSHEET.md) | ⚡ | Quick, condensed command reference |
 | [Learning Path](LEARNING_PATH.md) | 🧭 | Beginner → Advanced roadmap (staged) |

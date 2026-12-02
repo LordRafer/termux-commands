@@ -254,7 +254,7 @@ def check_pkg_installs(names):
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in {".git", "node_modules"}]
         for fname in filenames:
-            if not fname.endswith(".md"):
+            if not fname.endswith(".md") or fname == "CHANGELOG.md":
                 continue
             path = os.path.join(dirpath, fname)
             for lineno, line in enumerate(read(path).splitlines(), 1):

@@ -16,7 +16,7 @@ code and stderr when a command fails.
 You need **three** things:
 
 1. The **Termux** app.
-2. The **Termux:API** app (`com.termux.api`).
+2. The **Termux:API** app (`com.termux.api`) — [F-Droid](https://f-droid.org/en/packages/com.termux.api/) or [GitHub releases](https://github.com/termux/termux-api/releases).
 3. The **`termux-api` package** inside Termux.
 
 ```bash

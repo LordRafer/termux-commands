@@ -398,6 +398,8 @@ pkg install termux-api
 | `termux-vibrate` | Phone vibrate karo |
 | `termux-notification` | Notification bhejo |
 
+> Complete 57-command reference with permissions and troubleshooting: [TERMUX_API.md](TERMUX_API.md).
+
 **Example:**
 ```bash
 termux-battery-status
