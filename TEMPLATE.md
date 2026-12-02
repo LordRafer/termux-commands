@@ -2,6 +2,8 @@
 
 Copy this skeleton for every new command entry. Fill every section — a PR missing "Common Errors & Fixes" will be asked to add it.
 
+> **Note:** many existing entries predate this template. New entries and substantial rewrites should follow it; legacy entries can be upgraded incrementally.
+
 
 ## `command-name`
 
