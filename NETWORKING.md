@@ -6,6 +6,18 @@
 
 A collection of common **networking commands available in Termux/Linux** for diagnostics, connectivity testing, and network management.
 
+**Install what you need:** not every tool is preinstalled.
+
+| Command(s) | Package |
+|---|---|
+| `dig`, `host`, `nslookup` | `dnsutils` |
+| `ifconfig`, `arp`, `netstat` | `net-tools` |
+| `nmap` | `nmap` |
+| `nc` | `netcat-openbsd` |
+| `wget` | `wget` |
+| `ftp`, `traceroute` | `inetutils` |
+| `mtr`, `tshark` | not in the official Termux repos — use a container or build from source |
+
 ---
 
 ## `arp`
@@ -65,6 +77,12 @@ ftp 192.168.1.50
 ## `host`
 
 Perform DNS lookups to convert domain names into IP addresses.
+
+> Install if needed:
+
+```bash
+pkg install dnsutils
+```
 
 ### Example
 
